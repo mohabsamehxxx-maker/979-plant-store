@@ -1,0 +1,28 @@
+{
+  "plants": [
+    {
+      "id": "pothos",
+      "name": "Pothos",
+      "name_ar": "اللبلاب",
+      "category": "easy",
+      "price": 45,
+      "care_level": "سهل جداً"
+    },
+    {
+      "id": "snake_plant",
+      "name": "Snake Plant",
+      "name_ar": "جلد النمر",
+      "category": "easy",
+      "price": 55,
+      "care_level": "سهل جداً"
+    },
+    {
+      "id": "monstera",
+      "name": "Monstera",
+      "name_ar": "مونستيرا",
+      "category": "hanging",
+      "price": 120,
+      "care_level": "متوسط"
+    }
+  ]
+}

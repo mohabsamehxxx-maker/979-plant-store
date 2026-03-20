@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التصنيفات - 979</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lato:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-gray-900 font-lato">
+  
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-100 backdrop-blur-sm">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg flex items-center justify-center">
+          <span class="text-white font-poppins font-bold text-xl">979</span>
+        </div>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Page Header -->
+  <div class="max-w-7xl mx-auto px-6 py-12">
+    <h1 class="font-poppins text-4xl font-bold text-gray-900 mb-2" id="category-title">Loading...</h1>
+    <p class="text-gray-600">اكتشف مجموعتنا المتنوعة من النباتات</p>
+  </div>
+
+  <!-- Filters & Products -->
+  <div class="max-w-7xl mx-auto px-6 pb-20">
+    <div class="grid md:grid-cols-4 gap-8">
+      <!-- Filters Sidebar -->
+      <aside class="space-y-6">
+        <div class="p-4 bg-gray-50 rounded-xl">
+          <h3 class="font-poppins font-semibold mb-4">الفلترة</h3>
+          
+          <div class="mb-6">
+            <h4 class="text-sm font-medium text-gray-900 mb-3">مستوى العناية</h4>
+            <div class="space-y-2">
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="radio" name="care" value="easy" class="w-4 h-4 text-green-600">
+                <span class="text-sm text-gray-700">سهلة جداً</span>
+              </label>
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="radio" name="care" value="medium" class="w-4 h-4 text-green-600">
+                <span class="text-sm text-gray-700">متوسطة</span>
+              </label>
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="radio" name="care" value="hard" class="w-4 h-4 text-green-600">
+                <span class="text-sm text-gray-700">متقدمة</span>
+              </label>
+            </div>
+          </div>
+          
+          <div>
+            <h4 class="text-sm font-medium text-gray-900 mb-3">نطاق السعر</h4>
+            <div class="space-y-2">
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" class="w-4 h-4 text-green-600">
+                <span class="text-sm text-gray-700">أقل من 50 ر.س</span>
+              </label>
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" class="w-4 h-4 text-green-600">
+                <span class="text-sm text-gray-700">50 - 100 ر.س</span>
+              </label>
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" class="w-4 h-4 text-green-600">
+                <span class="text-sm text-gray-700">أكثر من 100 ر.س</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </aside>
+      
+      <!-- Products Grid -->
+      <div class="md:col-span-3">
+        <div class="flex justify-between items-center mb-8">
+          <p class="text-gray-600" id="count-text">0 منتج</p>
+          <select class="px-4 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500">
+            <option>الأحدث أولاً</option>
+            <option>الأقل سعراً أولاً</option>
+            <option>الأكثر سعراً أولاً</option>
+            <option>الأكثر مبيعاً</option>
+          </select>
+        </div>
+        
+        <div id="products-grid" class="grid md:grid-cols-3 gap-6">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+      <p>&copy; 2026 979 Flowith. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="category.js"></script>
+</body>
+</html>

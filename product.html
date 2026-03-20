@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تفاصيل النبتة - 979</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lato:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-gray-900 font-lato">
+  
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-100 backdrop-blur-sm">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg flex items-center justify-center">
+          <span class="text-white font-poppins font-bold text-xl">979</span>
+        </div>
+      </a>
+      
+      <button onclick="history.back()" class="px-4 py-2 text-gray-600 hover:text-gray-900 transition">
+        العودة
+      </button>
+    </nav>
+  </header>
+
+  <!-- Product Content -->
+  <div class="max-w-7xl mx-auto px-6 py-12">
+    <div class="grid md:grid-cols-2 gap-12">
+      <!-- Images -->
+      <div class="space-y-4">
+        <div class="bg-gray-100 rounded-2xl overflow-hidden h-96 md:h-full">
+          <img id="main-image" src="" alt="Plant" class="w-full h-full object-cover">
+        </div>
+        <div class="grid grid-cols-4 gap-4">
+          <button class="bg-gray-200 rounded-lg h-24 flex items-center justify-center text-gray-400">صورة</button>
+          <button class="bg-gray-200 rounded-lg h-24 flex items-center justify-center text-gray-400">صورة</button>
+          <button class="bg-gray-200 rounded-lg h-24 flex items-center justify-center text-gray-400">صورة</button>
+          <button class="bg-gray-200 rounded-lg h-24 flex items-center justify-center text-gray-400">صورة</button>
+        </div>
+      </div>
+      
+      <!-- Product Info -->
+      <div class="space-y-8">
+        <div>
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-sm bg-green-50 text-green-700 px-3 py-1 rounded-full" id="care-badge">سهلة العناية</span>
+            <span class="text-sm text-gray-500" id="category-text">نبات زينة</span>
+          </div>
+          <h1 class="font-poppins text-4xl font-bold text-gray-900 mb-2" id="plant-name">Loading...</h1>
+          <p class="text-gray-600 text-lg" id="plant-desc">Loading...</p>
+        </div>
+        
+        <!-- Price & Stock -->
+        <div class="py-6 border-y border-gray-200">
+          <div class="flex justify-between items-center mb-4">
+            <span class="text-gray-600">السعر:</span>
+            <span class="font-poppins text-3xl font-bold text-green-600" id="plant-price">---</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="text-gray-600">التوفر:</span>
+            <span class="text-green-600 font-medium">متوفر في المخزن</span>
+          </div>
+        </div>
+        
+        <!-- Actions -->
+        <div class="flex gap-4">
+          <button class="flex-1 bg-green-600 text-white py-3 rounded-lg font-medium hover:bg-green-700 transition">
+            أضف إلى السلة
+          </button>
+          <button class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-gray-200 transition">
+            ♡
+          </button>
+        </div>
+        
+        <!-- Quick Facts -->
+        <div class="grid grid-cols-2 gap-4 p-4 bg-gray-50 rounded-xl">
+          <div>
+            <p class="text-xs text-gray-500 mb-1">الحجم عند التسليم</p>
+            <p class="font-semibold text-gray-900" id="size">30-40 سم</p>
+          </div>
+          <div>
+            <p class="text-xs text-gray-500 mb-1">نوع الوعاء</p>
+            <p class="font-semibold text-gray-900">سيراميك 17 سم</p>
+          </div>
+          <div>
+            <p class="text-xs text-gray-500 mb-1">الرطوبة</p>
+            <p class="font-semibold text-gray-900" id="humidity">عالية</p>
+          </div>
+          <div>
+            <p class="text-xs text-gray-500 mb-1">درجة الحرارة</p>
+            <p class="font-semibold text-gray-900">18-25°C</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Care Guide Tabs -->
+    <div class="mt-20 border-t border-gray-200 pt-12">
+      <div class="flex gap-8 mb-8 border-b border-gray-200">
+        <button class="font-poppins font-semibold text-lg text-green-600 pb-4 border-b-2 border-green-600 transition">
+          دليل العناية
+        </button>
+        <button class="font-poppins font-semibold text-lg text-gray-600 hover:text-gray-900 pb-4 transition">
+          المشاكل الشائعة
+        </button>
+        <button class="font-poppins font-semibold text-lg text-gray-600 hover:text-gray-900 pb-4 transition">
+          التقييمات
+        </button>
+      </div>
+      
+      <!-- Care Info Grid -->
+      <div class="grid md:grid-cols-3 gap-6 mb-12">
+        <div class="p-6 bg-gradient-to-br from-yellow-50 to-orange-50 rounded-xl border border-yellow-200">
+          <h3 class="font-poppins font-semibold text-gray-900 mb-3 flex items-center gap-2">
+            <span class="text-2xl">☀️</span> الإضاءة
+          </h3>
+          <p class="text-gray-700 text-sm leading-relaxed" id="lighting">Loading...</p>
+        </div>
+        
+        <div class="p-6 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl border border-blue-200">
+          <h3 class="font-poppins font-semibold text-gray-900 mb-3 flex items-center gap-2">
+            <span class="text-2xl">💧</span> الري
+          </h3>
+          <p class="text-gray-700 text-sm leading-relaxed" id="watering">Loading...</p>
+        </div>
+        
+        <div class="p-6 bg-gradient-to-br from-emerald-50 to-teal-50 rounded-xl border border-emerald-200">
+          <h3 class="font-poppins font-semibold text-gray-900 mb-3 flex items-center gap-2">
+            <span class="text-2xl">🌱</span> التسميد
+          </h3>
+          <p class="text-gray-700 text-sm leading-relaxed" id="fertilizing">Loading...</p>
+        </div>
+      </div>
+      
+      <!-- Additional Care -->
+      <div class="p-8 bg-gray-50 rounded-xl">
+        <h3 class="font-poppins font-semibold text-lg text-gray-900 mb-4">معلومات إضافية</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h4 class="font-medium text-gray-900 mb-2">الرطوبة</h4>
+            <p class="text-gray-600 text-sm" id="humidity-detail">Loading...</p>
+          </div>
+          <div>
+            <h4 class="font-medium text-gray-900 mb-2">درجة الحرارة المثالية</h4>
+            <p class="text-gray-600 text-sm" id="temperature">Loading...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Related Products -->
+    <div class="mt-20 pt-12 border-t border-gray-200">
+      <h2 class="font-poppins text-3xl font-bold text-gray-900 mb-8">منتجات ذات صلة</h2>
+      <div id="related-products" class="grid md:grid-cols-4 gap-6">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-12 mt-20">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+      <p>&copy; 2026 979 Flowith. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="product.js"></script>
+</body>
+</html>
